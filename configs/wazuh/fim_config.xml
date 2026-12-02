@@ -1,0 +1,4 @@
+<!-- Configuration fragment, merge into existing syscheck section. -->
+<syscheck>
+  <directories realtime="yes" check_all="yes">/opt/fim-lab</directories>
+</syscheck>

@@ -1,0 +1,10 @@
+<group name="local,audit,sudo_monitoring,">
+  <rule id="100100" level="8">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^sudo_exec_lab$</field>
+    <field name="audit.auid">^1001$</field>
+    <description>LAB: Sudo execution attempt by labuser (UID 1001)</description>
+    <mitre><id>T1548.003</id></mitre>
+    <group>privilege_escalation,</group>
+  </rule>
+</group>
